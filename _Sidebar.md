@@ -1,7 +1,7 @@
 # Contents
 * [Introduction][introduction]
 * [Glossary][gloss]
-* [Explanation of Terms][expla]
+* [Explanation of Terms][expla]`
 * [Research Methodology][crisp]
 * [Literature Review][litrev]
 * [Background Information][background]
